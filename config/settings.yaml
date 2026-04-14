@@ -1,0 +1,6 @@
+model:
+  name: google/flan-t5-base
+  max_length: 200
+
+app:
+  debug: true
